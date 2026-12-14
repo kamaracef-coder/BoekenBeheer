@@ -1,0 +1,45 @@
+﻿<Window x:Class="BoekenBeheer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BoekenBeheer"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="35*"/>
+            <ColumnDefinition Width="125*"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Row="1"
+            Orientation="Horizontal"
+            HorizontalAlignment="Left" Margin="0,144,0,0" Grid.RowSpan="2" Width="150">
+
+            <Button Content="toevoegen"
+            Width="65"
+            Height="25"
+            Margin="10,0,5,0" Click="btn_toevoegen"/>
+
+            <Button Content="verwijderen"
+            Width="70"
+            Height="25"
+            Margin="0" Click="btn_verwijderen"/>
+
+        </StackPanel>
+
+        <TextBlock Grid.Row="1" Grid.Column="1" Text="Boeken Beheer" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+        <TextBlock Grid.Row="1" Grid.Column="1" Text="Boekenlijst" FontSize="18" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <ListBox x:Name="boekenListBox" Grid.Row="1" Grid.Column="1" Margin="10,94,10,10" Grid.RowSpan="2"/>
+        <TextBlock Grid.Row="1" Grid.Column="0" Text="Titel:" FontSize="14" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="12,5,0,0" />
+        <TextBox x:Name="boekTitelTextBox" Grid.Row="1" Grid.Column="0" Margin="10,31,10,0" VerticalAlignment="Top"/>
+        <TextBlock Grid.Row="1" Grid.Column="0" Text="Auteur:" FontSize="14" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="12,65,0,0" />
+        <TextBox x:Name="boekAuteurTextBox" Grid.Row="1" Grid.Column="0" Margin="10,91,10,0" VerticalAlignment="Top"/>
+    </Grid>
+</Window>
